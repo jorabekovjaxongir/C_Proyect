@@ -1,0 +1,8 @@
+D:\C_Proyect\C# My first project\obj\Debug\C# My first project.csproj.AssemblyReference.cache
+D:\C_Proyect\C# My first project\obj\Debug\C# My first project.csproj.CoreCompileInputs.cache
+D:\C_Proyect\C# My first project\bin\Debug\C# My first project.exe.config
+D:\C_Proyect\C# My first project\bin\Debug\C# My first project.exe
+D:\C_Proyect\C# My first project\bin\Debug\C# My first project.pdb
+D:\C_Proyect\C# My first project\obj\Debug\C# My first project.exe
+D:\C_Proyect\C# My first project\obj\Debug\C# My first project.pdb
+D:\C_Proyect\C# My first project\obj\Debug\C# My first project.exe.config
